@@ -258,3 +258,58 @@ mark{background:var(--ch);color:var(--ink);padding:0 .15em}
  .contact{padding-bottom:110px}
  .float{right:12px;bottom:12px;left:12px;text-align:center}
 }
+
+/* сравнение «сейчас / новый» */
+.ba-desk{margin-top:clamp(36px,4.5vw,64px)}
+.compare{position:relative;aspect-ratio:16/10;max-width:min(100%,calc((100svh - 90px) * 1.6));margin-inline:auto;overflow:hidden;box-shadow:0 0 0 1px var(--hair),0 40px 70px -40px rgba(0,0,0,.5);user-select:none;touch-action:pan-y;background:#fff}
+.compare>img,.c-old img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.c-old{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.c-handle{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:var(--ch);pointer-events:none;z-index:5}
+.c-handle span{position:absolute;top:50%;left:50%;width:56px;height:56px;margin:-28px 0 0 -28px;background:var(--ch);color:var(--ink);display:grid;place-items:center;font-weight:700;font-size:20px;letter-spacing:2px;box-shadow:0 10px 24px -10px rgba(0,0,0,.5)}
+.c-range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none;margin:0;z-index:6}
+.compare:has(.c-range:focus-visible){outline:3px solid var(--ch);outline-offset:4px}
+.c-label{position:absolute;bottom:18px;z-index:4;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;padding:8px 14px;pointer-events:none}
+.c-l{left:18px;background:var(--ink);color:#fff}
+.c-r{right:18px;background:var(--ch);color:var(--ink)}
+.ba-mob{display:none}
+.banote{margin-top:14px;font-size:13.5px;color:var(--mute);max-width:60em}
+
+/* запись: сейчас / новый */
+.bk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,4vw,60px);margin-top:clamp(50px,6vw,90px);align-items:start}
+.bk .phone{width:min(300px,100%);margin-inline:auto}
+.bk figcaption{margin-top:16px;text-align:center;font-size:16px;color:var(--body)}
+.tag{display:block;width:max-content;margin:0 auto 8px;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;padding:4px 10px;background:var(--ink);color:#fff}
+.tag.y{background:var(--ch);color:var(--ink)}
+
+/* поиск: источники */
+.srcnote{margin-top:16px;font-size:14px;color:var(--mute)}
+
+/* кабинет: пункты */
+.chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(30px,4vw,56px);border-top:1px solid var(--ink)}
+.chips li{padding:16px 18px 18px 0;border-bottom:1px solid var(--hair);font-size:15px;color:var(--body)}
+.chips b{display:block;font-family:"Noto Serif Display";font-variation-settings:"wdth" 70;font-weight:500;font-size:clamp(24px,2.2vw,32px);line-height:1.05;color:var(--ink);margin-bottom:4px;letter-spacing:-.02em}
+
+/* что входит */
+.inc4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(26px,3.4vw,48px);border-top:1px solid var(--ink)}
+.inc4 li{padding:18px 18px 20px 0;overflow-wrap:anywhere;hyphens:manual;border-bottom:1px solid var(--hair);font-family:"Noto Serif Display";font-variation-settings:"wdth" 62.5;font-weight:500;letter-spacing:-.03em;font-size:clamp(28px,2.9vw,44px);line-height:1}
+.inc4 .n{display:block;font-family:"Golos Text";font-size:11.5px;letter-spacing:.16em;font-weight:500;margin-bottom:10px}
+
+@media (max-width:860px){
+ .ba-desk{display:none}
+ .ba-mob{display:block;margin-top:32px}
+ .seg{display:grid;grid-template-columns:1fr 1fr;border:1.5px solid var(--ink);margin-bottom:22px}
+ .seg button{font:600 15px "Golos Text";color:var(--ink);background:none;border:0;min-height:48px;cursor:pointer}
+ .seg button[aria-selected="true"]{background:var(--ink);color:#fff}
+ .seg button[data-v="new"][aria-selected="true"]{background:var(--ch);color:var(--ink)}
+ .phone-xl{width:min(300px,80%);margin-inline:auto;display:grid}
+ .phone-xl img{grid-area:1/1}
+ .phone-xl[data-show="old"] .m-new,.phone-xl[data-show="new"] .m-old{opacity:0}
+ .banote{text-align:left}
+ .bk{gap:12px;margin-top:44px}
+ .bk .phone{border-radius:22px;padding:5px}.bk .phone img{border-radius:18px}
+ .bk figcaption{font-size:13.5px;margin-top:10px}
+ .chips,.inc4{grid-template-columns:1fr 1fr}
+}
+
+.only-d{display:inline}
+@media (max-width:860px){.only-d{display:none}}
