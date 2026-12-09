@@ -3,166 +3,178 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Предложение СММ Сферы</title>
-<meta name="description" content="Коммерческое предложение для Музея сыра 37, Иваново: новый сайт с маскотом, онлайн-записью и кабинетом администратора.">
+<title>Новый сайт для Музея сыра 37. Предложение СММ Сферы</title>
+<meta name="description" content="Коммерческое предложение для Музея сыра 37, Иваново: новый сайт с онлайн-записью на дату и время, сертификатами и кабинетом администратора.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#1a1410">
-<link rel="icon" href="img/mascot.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f7f6f3">
+<link rel="icon" href="img/logo-museum.png" type="image/png">
+<link rel="preload" href="fonts/NotoSerifDisplay-normal-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<a class="tg-float" href="#contact">
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 4.1 2.9 11.2c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.5zM8.9 13.9l9.4-5.9c.4-.3.8-.1.5.2l-7.8 7-.3 3.4-1.8-4.7z"/></svg>
-  <span>Связаться с агентством</span>
-</a>
+<a class="float" href="#contact">Связаться с агентством</a>
+
+<header class="wrap topbar">
+  <img src="img/smm-sfera-trim.png" alt="СММ Сфера" width="212" height="190">
+  <span class="lab">Предложение · декабрь 2026</span>
+</header>
 
 <!-- ПЕРВЫЙ ЭКРАН -->
-<header class="hero">
-  <div class="wrap hero-bar">
-    <img class="logo" src="img/logo-museum.png" alt="Музей сыра 37" width="703" height="670">
-    <div class="bar-agency"><span>КП подготовлено:</span><img class="logo" src="img/smm-sfera-trim.png" alt="СММ Сфера" width="212" height="190"></div>
-  </div>
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <p class="kick">Предложение для Музея сыра 37, Иваново</p>
-      <h1>Новый сайт, где <em>маскот</em> встречает гостя и записывает на экскурсию</h1>
-      <p class="hero-sub">Расписание, запись на дату и время, сертификаты и кабинет администратора.</p>
-      <p class="hero-price"><b>25&nbsp;000&nbsp;₽</b><span>админка включена<br>срок — 7 дней</span></p>
+<section class="hero" id="top">
+  <div class="wrap hero-in">
+    <div class="hcopy">
+      <span class="lab">Для Музея сыра 37 · Иваново</span>
+      <h1 class="ser">Новый сайт, где гость <i>сам</i> выбирает дату и время</h1>
+      <p class="hsub">Расписание, запись без звонка, сертификаты и кабинет администратора.</p>
+      <div class="hprice"><b>25&nbsp;000&nbsp;₽</b><span>кабинет администратора включён<br>срок: 7 дней</span></div>
+      <div class="hcta"><a class="btn" href="#contact">Обсудить</a><a class="l" href="#mock">Смотреть макет</a></div>
     </div>
-    <div class="hero-shot">
-      <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="shot-rel"><img src="img/new-home-d-nm.webp" alt="Макет главной страницы нового сайта музея с маскотом" width="1600" height="1000" fetchpriority="high"><img class="hero-mascot" src="img/mascot.svg" alt="" width="380" height="470"></div></div>
-    </div>
+    <figure class="hphoto"><img src="img/photo-wine.webp" alt="Бокалы вина, сыры и виноград на деревянной доске" width="1800" height="1125" fetchpriority="high"></figure>
   </div>
-</header>
+</section>
 
 <main>
 
 <!-- ПРОБЛЕМЫ -->
 <section class="probs wrap" id="problems">
-  <h2 class="big">Что сейчас мешает</h2>
-  <p class="lede">8 декабря мы проверили cheese-museum37.ru с компьютера и телефона. Вот пять вещей, которые мешают гостям записаться.</p>
+  <div class="rule lab"><span>Что сейчас мешает</span><span>Проверка 8 декабря</span></div>
+  <h2 class="big ser">Пять вещей, из-за которых гость <i>не записывается</i></h2>
+  <p class="lede">Мы проверили cheese-museum37.ru с компьютера и телефона. Сначала самое важное.</p>
 
-  <article class="prob">
-    <div class="p-copy">
-      <span class="num">1</span>
-      <h3>Билет куплен, а место ещё не закреплено</h3>
-      <p>После оплаты гость должен позвонить и подтвердить бронь. Это лишний шаг, на нём легко потерять гостя. К тому же номер на странице экскурсии обрезан: видно «8&nbsp;(963)&nbsp;151-99-4».</p>
-      <figure class="crop"><img src="img/old-phone.webp" alt="Номер телефона на странице экскурсий обрывается на последней цифре" loading="lazy" width="538" height="252"><figcaption>Страница экскурсий, номер обрывается</figcaption></figure>
-    </div>
-    <div class="p-shot"><div class="phone reveal"><img src="img/old-pay-m.webp" alt="Страница билета: после оплаты подтвердите бронь по телефону" loading="lazy" width="780" height="1688"></div></div>
-  </article>
-
-  <article class="prob flip">
-    <div class="p-copy">
-      <span class="num">2</span>
-      <h3>В продаже мастер-классы, которых уже нет</h3>
-      <p>В каталоге 8 декабря всё ещё стояли 5 и 6 декабря. Гость может заплатить за прошедшую дату. А у хачапури на 5 декабря время 14:00, хотя на афише 13:00.</p>
-    </div>
-    <div class="p-shot"><div class="browser reveal"><div class="bar"><i></i><i></i><i></i></div><div class="hl-wrap"><img src="img/old-dates-d.webp" alt="Каталог мастер-классов с датами 5 и 6 декабря" loading="lazy" width="1440" height="900"><span class="hl h1"><b>уже прошло</b></span><span class="hl h2"><b>уже прошло</b></span></div></div></div>
-  </article>
-
-  <article class="prob">
-    <div class="p-copy">
-      <span class="num">3</span>
+  <div class="pair">
+    <article class="pr reveal">
+      <div class="pt"><b>P1</b><span>01</span></div>
+      <h3>Билет куплен, а место не закреплено</h3>
+      <p>После оплаты нужно позвонить и подтвердить бронь. Лишний шаг, на нём легко потерять гостя. К тому же номер на странице экскурсии обрывается: видно «8&nbsp;(963)&nbsp;151-99-4».</p>
+      <div class="phone"><img src="img/old-pay-m.webp" alt="Страница билета: после оплаты подтвердите бронь по телефону" loading="lazy" width="780" height="1688"></div>
+    </article>
+    <article class="pr reveal">
+      <div class="pt"><b>P1</b><span>02</span></div>
       <h3>Расписание — это картинка</h3>
-      <p>На телефоне афишу не прочитать, не увеличив её пальцами, а выбрать дату и записаться на ней нельзя. Гостю приходится искать, куда звонить.</p>
-    </div>
-    <div class="p-shot"><div class="phone reveal"><img src="img/old-sched-m.webp" alt="Расписание мастер-классов в виде двух картинок на телефоне" loading="lazy" width="780" height="1688"></div></div>
-  </article>
+      <p>На телефоне афишу не прочитать без увеличения, а выбрать на ней дату и записаться нельзя.</p>
+      <div class="phone"><img src="img/old-sched-m.webp" alt="Расписание мастер-классов в виде двух картинок на телефоне" loading="lazy" width="780" height="1688"></div>
+    </article>
+  </div>
 
-  <article class="prob flip">
-    <div class="p-copy">
-      <span class="num">4</span>
-      <h3>С телефона сайт открывается медленно</h3>
-      <p>Проверка Google Lighthouse на телефоне: главный экран полностью появляется за 8,2 секунды. Страница весит 2,4 МБ.</p>
-      <dl class="stats"><div><dt>54</dt><dd>из 100 по скорости на телефоне</dd></div><div><dt>8,2 с</dt><dd>до главного экрана</dd></div><div><dt>2,4 МБ</dt><dd>вес страницы</dd></div></dl>
+  <article class="pr-wide pr reveal">
+    <div>
+      <div class="pt"><b>P1</b><span>03</span></div>
+      <h3>В продаже мастер-классы, которых уже нет</h3>
+      <p>8 декабря в каталоге всё ещё стояли 5 и 6 декабря. Гость может заплатить за прошедшую дату. А у хачапури на 5 декабря время 14:00, хотя на афише 13:00.</p>
     </div>
-    <div class="p-shot"><div class="phone reveal"><img src="img/old-home-m.webp" alt="Главный экран сайта на телефоне" loading="lazy" width="780" height="1688"></div></div>
-  </article>
-
-  <article class="prob">
-    <div class="p-copy">
-      <span class="num">5</span>
-      <h3>Маскота на сайте не видно</h3>
-      <p>На первом экране его нет. Он есть только на картинках сертификатов и афиш. А это самое узнаваемое, что есть у музея, и на сайте оно ничего не делает.</p>
-    </div>
-    <div class="p-shot"><div class="browser reveal"><div class="bar"><i></i><i></i><i></i></div><img src="img/old-home-d.webp" alt="Главный экран сайта на компьютере без маскота" loading="lazy" width="1440" height="900"></div></div>
+    <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="hl-wrap"><img src="img/old-dates-d.webp" alt="Каталог мастер-классов с датами 5 и 6 декабря" loading="lazy" width="1440" height="900"><span class="hl h1"><b>уже прошло</b></span><span class="hl h2"><b>уже прошло</b></span></div></div>
   </article>
 </section>
 
-<!-- МАКЕТ -->
-<section class="mock" id="mock">
+<section class="speed">
+  <div class="wrap speed-in">
+    <div class="phone reveal"><img src="img/old-home-m.webp" alt="Главный экран сайта на телефоне" loading="lazy" width="780" height="1688"></div>
+    <article class="pr reveal">
+      <div class="pt"><b>P1</b><span>04</span></div>
+      <h3>С телефона сайт открывается медленно</h3>
+      <p>Проверка Google Lighthouse на телефоне: главный экран появляется за 8,2 секунды, страница весит 2,4 МБ.</p>
+      <dl class="stats"><div><dt>54</dt><dd>из 100 по скорости на телефоне</dd></div><div><dt>8,2&nbsp;с</dt><dd>до главного экрана</dd></div><div><dt>2,4&nbsp;МБ</dt><dd>вес страницы</dd></div></dl>
+    </article>
+  </div>
+</section>
+
+<section class="wrap pr-small" style="padding-bottom:clamp(60px,8vw,120px)">
+  <article class="pr reveal">
+    <div class="pt"><b class="p2">P2</b><span>05</span></div>
+    <h3>Маскота на сайте не видно</h3>
+    <p>На первом экране его нет. Он есть только на картинках сертификатов и афиш. А это самое узнаваемое, что есть у музея.</p>
+  </article>
+  <div class="browser reveal"><div class="bar"><i></i><i></i><i></i></div><img src="img/old-home-d.webp" alt="Главный экран сайта на компьютере без маскота" loading="lazy" width="1440" height="900"></div>
+</section>
+
+<!-- МАКЕТЫ -->
+<section class="mocks dark" id="mock">
   <div class="wrap">
-    <h2 class="big">Как это может выглядеть</h2>
-    <div class="mock-stage">
-      <div class="browser reveal"><div class="bar"><i></i><i></i><i></i></div><img src="img/new-sch-d.webp" alt="Макет страницы мастер-классов на компьютере: дата, время и форма записи" loading="lazy" width="1600" height="1000"></div>
-      <div class="phone reveal"><img src="img/new-sch-m.webp" alt="Макет страницы мастер-классов на телефоне" loading="lazy" width="780" height="1688"></div>
+    <div class="rule lab"><span>Макет</span><span>Главная и запись</span></div>
+    <h2 class="big ser">Так будет выглядеть <i>новый сайт</i></h2>
+    <p class="lede2">Журнальная вёрстка, крупные фото и жёлтый как цвет сыра. Запись на дату и время работает на компьютере и на телефоне.</p>
+
+    <div class="mrow reveal">
+      <div class="m-d"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="img/mock-home-d.webp" alt="Макет главной страницы нового сайта на компьютере" loading="lazy" width="1440" height="900"></div><p class="cap">Главная</p></div>
+      <div class="m-p"><div class="phone"><img src="img/mock-home-m.webp" alt="Макет главной страницы на телефоне" loading="lazy" width="780" height="1688"></div></div>
     </div>
-    <p class="cap">Примерный вид. Всё правится по согласованию на установочной встрече</p>
+
+    <div class="mrow mid reveal">
+      <div class="m-d"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="img/mock-home-mid-d.webp" alt="Макет: блок «Что попробуете» с мастер-классами и маскотом" loading="lazy" width="1440" height="900"></div><p class="cap">Мастер-классы на главной, маскот встречает гостя</p></div>
+    </div>
+
+    <div class="mrow rev reveal">
+      <div class="m-d"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="img/mock-book-d.webp" alt="Макет страницы записи: выбор даты, времени и форма" loading="lazy" width="1440" height="900"></div><p class="cap">Запись: день, время и форма</p></div>
+      <div class="m-p"><div class="phone"><img src="img/mock-book-m.webp" alt="Макет страницы записи на телефоне" loading="lazy" width="780" height="1688"></div></div>
+    </div>
+
+    <p class="note">Фото на макетах взяты с нынешнего сайта музея. К запуску возьмём ваши собственные снимки.</p>
   </div>
 </section>
 
 <!-- ЧТО ВХОДИТ -->
-<section class="incl wrap">
-  <h2 class="big">Что входит</h2>
-  <ol class="incl-list">
-    <li><b>Дизайн сайта с маскотом</b><span>главная, экскурсии, мастер-классы, сертификаты, контакты</span></li>
-    <li><b>Расписание на сайте</b><span>экскурсии и мастер-классы по датам, а не картинкой</span></li>
-    <li><b>Запись на дату и время</b><span>гость выбирает сам, без подтверждающего звонка</span></li>
-    <li><b>Подарочные сертификаты</b><span>номиналы и заявка на сайте</span></li>
-    <li><b>Кабинет администратора</b><span>афиша, цены и записи, всё меняете сами</span></li>
-    <li><b>Телефон и скорость</b><span>удобно с телефона, лёгкие картинки</span></li>
+<section class="incl wrap" id="included">
+  <div class="rule lab"><span>Что входит</span><span>Всё в одной цене</span></div>
+  <h2 class="big ser">Что вы <i>получаете</i></h2>
+  <ol class="il">
+    <li class="reveal"><span class="n">01</span><h3>Новый дизайн сайта</h3><p>Главная, экскурсии, мастер-классы, сертификаты, контакты. С маскотом и версией для телефона.</p></li>
+    <li class="reveal"><span class="n">02</span><h3>Запись на дату и время</h3><p>Гость выбирает сам, подтверждающий звонок не нужен.</p></li>
+    <li class="reveal"><span class="n">03</span><h3>Подарочные сертификаты</h3><p>Номиналы и заявка прямо на сайте.</p></li>
+    <li class="reveal"><span class="n">04</span><h3>Кабинет администратора</h3><p>Афишу, цены и записи меняете сами.</p></li>
   </ol>
 </section>
 
-<!-- ЦЕНА -->
-<section class="price" id="price">
-  <div class="wrap price-in">
-    <div class="price-main">
-      <p class="pl">Стоимость</p>
-      <p class="pv">25&nbsp;000&nbsp;₽</p>
-      <p class="pn">кабинет администратора включён</p>
-      <p class="pt">Срок — 7 дней</p>
-    </div>
-    <div class="price-res">
-      <h3>Что получит музей</h3>
-      <ul>
-        <li>Гости записываются сами, без звонка</li>
-        <li>Афишу и цены вы меняете в кабинете, без программиста</li>
-        <li>Маскот работает на узнаваемость музея</li>
-      </ul>
-      <h3>Следующий шаг</h3>
-      <p>Напишите или позвоните нам. На установочной встрече согласуем макет и начнём работу.</p>
+<section class="priceband" id="price">
+  <div class="wrap pb-in">
+    <span class="lab">Стоимость</span>
+    <div class="pbig">25&nbsp;000&nbsp;₽</div>
+    <div class="pdet">
+      <p><b>Кабинет администратора включён.</b></p>
+      <p class="t">Срок: 7 дней</p>
+      <p class="s">В стоимость входит всё, что перечислено выше.</p>
     </div>
   </div>
+  <img class="m-point" src="img/mascot-point.png" alt="" width="397" height="367" loading="lazy">
 </section>
 
-<!-- КОНТАКТЫ -->
-<section class="final" id="contact">
-  <img class="final-bg" src="img/final-bg.webp" alt="" loading="lazy">
-  <div class="wrap final-copy">
-    <h2 class="big">Давайте обсудим</h2>
-    <p>Созвонимся или встретимся. Покажем макет и ответим на вопросы.</p>
-    <a class="final-phone" href="tel:+79612447997">+7 (961) 244-79-97</a>
-    <div class="final-actions">
-    <a class="tg-btn" href="https://t.me/+79612447997" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 4.1 2.9 11.2c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.5zM8.9 13.9l9.4-5.9c.4-.3.8-.1.5.2l-7.8 7-.3 3.4-1.8-4.7z"/></svg>
-      <span>Написать в Telegram<small>СММ Сфера</small></span>
-    </a>
-    <a class="call-btn" href="tel:+79612447997">Позвонить</a>
+<!-- РЕЗУЛЬТАТ -->
+<section class="result">
+  <img class="bg" src="img/photo-fondue.webp" alt="" loading="lazy" width="1920" height="1130">
+  <div class="wrap res-in">
+    <div class="rule lab"><span>Что получит музей</span><span>Дальше</span></div>
+    <div class="rl">
+      <p>Гости записываются <u>сами</u>, без звонка.</p>
+      <p>Афишу и цены вы меняете в кабинете, без программиста.</p>
+      <p>Маскот и фото работают на узнаваемость музея.</p>
     </div>
-    <p class="final-links"><a href="mailto:smmsfera37@yandex.ru">smmsfera37@yandex.ru</a><a href="https://smmsfera.ru" target="_blank" rel="noopener">smmsfera.ru</a><a href="https://vk.com/smmsferaofficial" target="_blank" rel="noopener">ВКонтакте</a></p>
-    <div class="final-agency"><img src="img/smm-sfera.png" alt="СММ Сфера" width="256" height="256" loading="lazy"><span>СММ Сфера</span></div>
+    <div class="next"><a class="btn y" href="#contact">Написать нам</a><p>Следующий шаг: напишите или позвоните. На установочной встрече согласуем макет и начнём работу.</p></div>
   </div>
+  <img class="m-plate" src="img/mascot-plate.png" alt="" width="418" height="370" loading="lazy">
 </section>
 
 </main>
 
-<footer class="foot wrap">
-  <p>СММ Сфера, маркетинговое агентство</p>
-  <p>Проверка cheese-museum37.ru: 8 декабря 2026, Google Lighthouse и скриншоты в браузере на 1440 и 390 px. Фото и афиши взяты с сайта музея.</p>
-</footer>
+<!-- КОНТАКТЫ -->
+<section class="final dark" id="contact">
+  <div class="wrap">
+    <div class="rule lab"><span>Контакты</span><span>СММ Сфера</span></div>
+    <img class="m-wave" src="img/mascot-wave.png" alt="" width="416" height="367" loading="lazy">
+    <h2 class="ser">Давайте <i>обсудим</i></h2>
+    <div class="fgrid">
+      <div>
+        <a class="fphone" href="tel:+79612447997">+7 (961) 244-79-97</a>
+        <div class="fact"><a class="btn y" href="https://t.me/+79612447997" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn o" href="tel:+79612447997">Позвонить</a></div>
+      </div>
+      <div>
+        <div class="flinks"><a href="mailto:smmsfera37@yandex.ru">smmsfera37@yandex.ru</a><a href="https://smmsfera.ru" target="_blank" rel="noopener">smmsfera.ru</a><a href="https://vk.com/smmsferaofficial" target="_blank" rel="noopener">vk.com/smmsferaofficial</a></div>
+        <div class="fag"><img src="img/smm-sfera-trim.png" alt="СММ Сфера" width="212" height="190" loading="lazy"><span>Маркетинговое агентство<br>СММ Сфера</span></div>
+      </div>
+    </div>
+    <div class="foot"><p>Проверка cheese-museum37.ru: 8 декабря 2026, Google Lighthouse и скриншоты в браузере на 1440 и 390 px.</p><p>Фото и афиши взяты с нынешнего сайта музея. Для запуска используем ваши собственные.</p></div>
+  </div>
+</section>
 
 <script src="app.js" defer></script>
 </body>
