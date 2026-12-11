@@ -473,4 +473,3 @@ button,input,select,textarea{font-family:inherit}
 @media (max-width:860px){.chain li,.chain li.last{grid-template-columns:32px 1fr}.chain li small{grid-column:2;margin-top:3px;font-size:14.5px}}
 .chain li.last.new{background:none;padding-inline:0;margin-inline:0}
 .st-t .lab{color:var(--ink)}
-.crow .tnote{display:block;margin-top:8px;font-size:13.5px;line-height:1.4;font-weight:400;color:var(--mute)}
