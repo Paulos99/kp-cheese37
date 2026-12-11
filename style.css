@@ -448,3 +448,8 @@ mark{background:var(--ch);color:var(--ink);padding:0 .15em}
  .scr figcaption{font-size:14px}
  .scr.m-only{grid-template-columns:44%}
 }
+
+/* совет под стоимостью */
+.extra{border-top:1px solid var(--hair);margin-top:clamp(28px,3.5vw,44px);padding-top:14px;max-width:46em}
+.extra .lab{color:var(--ink)}
+.extra p+p{margin-top:6px;font-size:16px;line-height:1.45;color:var(--body)}
