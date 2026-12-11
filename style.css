@@ -457,3 +457,19 @@ mark{background:var(--ch);color:var(--ink);padding:0 .15em}
 h1,h2,h3,h4,.vt,.tel,.rl p{letter-spacing:-.02em}
 h1,h2,h3,i,em{font-style:normal}
 button,input,select,textarea{font-family:inherit}
+/* Связки пути гостя */
+.intro{margin-top:clamp(22px,2.6vw,36px);font-size:clamp(19px,1.7vw,25px);line-height:1.35;font-weight:500;letter-spacing:-.01em;max-width:34em;color:#2a2926}
+.path3{display:flex;flex-wrap:wrap;gap:10px clamp(24px,4vw,64px);margin-top:clamp(18px,2vw,28px);font-size:clamp(17px,1.4vw,21px);font-weight:600;letter-spacing:-.01em}
+.path3 li{display:flex;align-items:baseline;gap:10px}
+.path3 b{font-weight:700;color:var(--ch);-webkit-text-stroke:1px var(--ink);font-size:1.25em}
+.chainbox{margin-top:clamp(36px,4.5vw,64px);max-width:980px}
+.chain li{grid-template-columns:44px minmax(0,15em) 1fr;column-gap:clamp(12px,2vw,28px)}
+.chain li small{margin-top:0;align-self:baseline;font-size:16px}
+.chain li.last{grid-template-columns:56px minmax(0,15em) 1fr}
+.chain-t{font-size:clamp(20px,1.7vw,26px);line-height:1.15;margin-bottom:16px}
+.chain li>span{display:block}
+.chain li small{display:block;margin-top:4px;font-size:15px;line-height:1.4;font-weight:400;letter-spacing:0;color:var(--mute)}
+.chain li.last small{color:var(--body)}
+@media (max-width:860px){.chain li,.chain li.last{grid-template-columns:32px 1fr}.chain li small{grid-column:2;margin-top:3px;font-size:14.5px}}
+.chain li.last.new{background:none;padding-inline:0;margin-inline:0}
+.st-t .lab{color:var(--ink)}
