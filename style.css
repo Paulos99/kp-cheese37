@@ -435,3 +435,16 @@ mark{background:var(--ch);color:var(--ink);padding:0 .15em}
  .chain li{font-size:24px}
  .chain li.last{margin-inline:-8px;padding-inline:8px}
 }
+
+/* экраны нового сайта */
+.screens .scr-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,3.5vw,56px) clamp(18px,3vw,48px);margin-top:clamp(30px,4vw,56px)}
+.scr{display:grid;grid-template-columns:minmax(0,1fr) 26%;gap:clamp(12px,1.6vw,24px);align-items:start}
+.scr figcaption{grid-column:1/-1;margin-top:4px;font-size:15.5px;line-height:1.35;color:var(--body)}
+.scr .phone{width:100%}
+.scr.m-only{grid-template-columns:26%}
+@media (max-width:860px){
+ .screens .scr-grid{grid-template-columns:1fr;gap:36px}
+ .scr{grid-template-columns:minmax(0,1fr) 34%;gap:12px}
+ .scr figcaption{font-size:14px}
+ .scr.m-only{grid-template-columns:44%}
+}
