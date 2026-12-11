@@ -322,3 +322,16 @@ mark{background:var(--ch);color:var(--ink);padding:0 .15em}
 .facts li{font-size:16px}
 .days li{line-height:1.45}
 .crow p{font-size:16px}
+
+/* главные проблемы */
+.plist{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(32px,5vw,90px);margin-top:clamp(30px,4vw,56px);border-top:1px solid var(--ink)}
+.plist li{display:grid;grid-template-columns:clamp(52px,5vw,84px) 1fr;gap:clamp(12px,1.6vw,24px);padding:clamp(20px,2.2vw,32px) 0;border-bottom:1px solid var(--hair);align-items:start}
+.pn{font-family:"Noto Serif Display";font-variation-settings:"wdth" 62.5;font-weight:500;font-size:clamp(40px,4.4vw,68px);line-height:.85;letter-spacing:-.03em;color:var(--ink);position:relative}
+.pn::after{content:"";display:block;width:28px;height:5px;background:var(--ch);margin-top:12px}
+.plist h3{font-family:"Noto Serif Display";font-variation-settings:"wdth" 70;font-weight:500;letter-spacing:-.02em;font-size:clamp(25px,2.3vw,34px);line-height:1.05;margin-bottom:10px}
+.plist p{font-size:16.5px;line-height:1.45;color:var(--body);max-width:36em}
+@media (max-width:860px){
+ .plist{grid-template-columns:1fr}
+ .plist li{grid-template-columns:48px 1fr;padding:18px 0}
+ .pn::after{width:22px;height:4px;margin-top:8px}
+}
