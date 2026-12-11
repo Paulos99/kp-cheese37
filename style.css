@@ -473,3 +473,8 @@ button,input,select,textarea{font-family:inherit}
 @media (max-width:860px){.chain li,.chain li.last{grid-template-columns:32px 1fr}.chain li small{grid-column:2;margin-top:3px;font-size:14.5px}}
 .chain li.last.new{background:none;padding-inline:0;margin-inline:0}
 .st-t .lab{color:var(--ink)}
+/* Появление при прокрутке */
+html.anim .rv{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.7,.2,1) var(--d,0ms),transform .7s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
+html.anim .rv.rv-img{transform:translateY(24px) scale(.98)}
+html.anim .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html.anim .rv{opacity:1;transform:none;transition:none}}
